@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useState } from "react";
 import {
   Link,
@@ -121,7 +122,7 @@ function Booking() {
 
       const response = await axios.post(
 
-        "http://localhost:8080/api/bookings",
+        API_URL + "/api/bookings",
 
         {
           service,

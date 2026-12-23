@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -103,7 +104,7 @@ function Dashboard() {
       try {
 
         const response = await axios.get(
-          "http://localhost:8080/api/bookings/my",
+          API_URL + "/api/bookings/my",
           {
             headers: {
               Authorization: `Bearer ${token}`

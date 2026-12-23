@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -85,7 +86,7 @@ function MyBookings() {
 
         const response = await axios.get(
 
-          "http://localhost:8080/api/bookings/my",
+          API_URL + "/api/bookings/my",
 
           {
             headers: {
@@ -185,7 +186,7 @@ function MyBookings() {
 
       await axios.put(
 
-        `http://localhost:8080/api/bookings/${bookingId}/cancel`,
+        `${API_URL}/api/bookings/${bookingId}/cancel`,
 
         {},
 

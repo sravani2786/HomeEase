@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useState, useEffect, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -11,7 +12,7 @@ import {
 
 import "../admin.css";
 
-const API = "http://localhost:8080/api/admin";
+const API = API_URL + "/api/admin";
 
 const navigation = [
   { name: "Overview", icon: LayoutDashboard },

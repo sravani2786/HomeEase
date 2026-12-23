@@ -1,0 +1,15 @@
+target/
+.git/
+.idea/
+.vscode/
+*.log
+*.iml
+.env
+.env.*
+*.pem
+*.key
+*.jks
+
+**/application.properties
+**/application-*.properties
+!src/main/resources/application-prod.properties

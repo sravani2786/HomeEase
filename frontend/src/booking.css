@@ -1,0 +1,377 @@
+/* Booking Page */
+
+.cb-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.cb-back:hover {
+  color: #1d4ed8;
+}
+
+.cb-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+
+/* Booking Form Panel */
+
+.cb-panel {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 5px 20px #0f172a06;
+}
+
+.cb-panel h2 {
+  color: #0f172a;
+  font-size: 24px;
+  margin: 0 0 10px;
+}
+
+.cb-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 26px;
+}
+
+/* Selected Service */
+
+.cb-selected-service {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  margin-bottom: 28px;
+  background: linear-gradient(
+    120deg,
+    #eff6ff,
+    #ecfeff
+  );
+  border: 1px solid #dbeafe;
+  border-radius: 13px;
+}
+
+.cb-selected-service p {
+  color: #2563eb;
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+.cb-selected-service h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.cb-selected-service .cd-icon {
+  flex-shrink: 0;
+}
+
+/* Form Fields */
+
+.cb-form fieldset {
+  padding: 0;
+  margin: 0;
+  border: none;
+  min-width: 0;
+}
+
+.cb-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cb-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.cb-field label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cb-field label svg {
+  color: #2563eb;
+}
+
+.cb-field input,
+.cb-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  color: #0f172a;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.cb-field textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.cb-field input:focus,
+.cb-field textarea:focus {
+  background: white;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.cb-field input::placeholder,
+.cb-field textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Buttons */
+
+.cb-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cb-primary:hover {
+  background: #1d4ed8;
+  color: white;
+}
+
+.cb-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cb-submit {
+  width: 100%;
+  padding: 17px;
+}
+
+.cb-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.cb-secondary:hover {
+  background: #eff6ff;
+}
+
+/* Booking Summary */
+
+.cb-summary {
+  background: white;
+  padding: 26px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  position: sticky;
+  top: 24px;
+}
+
+.cb-summary h2 {
+  font-size: 23px;
+  color: #0f172a;
+  margin: 0 0 15px;
+}
+
+.cb-summary-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cb-summary-row svg {
+  color: #2563eb;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.cb-summary-row p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0 0 7px;
+}
+
+.cb-summary-row strong {
+  color: #0f172a;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* Booking Notice */
+
+.cb-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border-radius: 12px;
+  background: #eff6ff;
+  margin-top: 24px;
+  color: #1d4ed8;
+}
+
+.cb-notice svg {
+  flex-shrink: 0;
+}
+
+.cb-notice strong {
+  font-size: 14px;
+}
+
+.cb-notice p {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+
+/* Success Page */
+
+.cb-success {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  padding: 45px 25px;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+  box-shadow: 0 8px 25px #0f172a08;
+}
+
+.cb-success-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 85px;
+  height: 85px;
+  background: #d1fae5;
+  color: #059669;
+  border-radius: 50%;
+  margin: 0 auto 22px;
+}
+
+.cb-success h1 {
+  font-size: clamp(25px, 4vw, 32px);
+  color: #0f172a;
+  margin: 0 0 14px;
+}
+
+.cb-success > p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.cb-receipt {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  max-width: 450px;
+  margin: 25px auto;
+  padding: 22px;
+  text-align: left;
+}
+
+.cb-receipt p {
+  color: #475569;
+  margin: 0 0 14px;
+  font-size: 15px;
+}
+
+.cb-receipt strong {
+  color: #0f172a;
+}
+
+.cb-success-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Error Message */
+
+.cb-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+
+  .cb-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cb-summary {
+    position: static;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .cb-panel,
+  .cb-summary {
+    padding: 20px;
+  }
+
+  .cb-form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .cb-success-actions {
+    flex-direction: column;
+  }
+
+  .cb-selected-service {
+    padding: 15px;
+  }
+
+}

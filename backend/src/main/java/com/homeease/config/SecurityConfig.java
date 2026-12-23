@@ -96,12 +96,21 @@ public class SecurityConfig {
         CorsConfiguration config = new CorsConfiguration();
 
         config.setAllowedOrigins(
-            List.of("http://localhost:5173")
+            List.of(
+                "http://localhost:5173",
+                "https://home-ease-iota.vercel.app"
+            )
         );
 
         config.setAllowedMethods(
-            List.of("GET", "POST", "PUT",
-                    "PATCH", "DELETE", "OPTIONS")
+            List.of(
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE",
+                "OPTIONS"
+            )
         );
 
         config.setAllowedHeaders(List.of("*"));
